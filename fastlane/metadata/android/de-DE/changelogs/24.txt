@@ -1,0 +1,4 @@
+Bibelverse überarbeitet:
+• 40 neue Verspaare, unter anderem aus Rut, Jeremia, Ester und Zefanja
+• Doppelte Verse entfernt
+• Bibelstellen korrigiert: Ein Tippen öffnet jetzt den richtigen Vers

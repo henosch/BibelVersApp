@@ -8,8 +8,8 @@ android {
         applicationId "de.henosch.bibelvers"
         minSdk = 23
         targetSdk = 37
-        versionCode 22
-        versionName "2.3.5"
+        versionCode 24
+        versionName "2.3.6"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
