@@ -262,7 +262,7 @@ class SettingsActivity : BaseActivity() {
         binding.bibleVersionSpinner.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
             override fun onItemSelected(parent: AdapterView<*>, view: View?, position: Int, id: Long) {
                 val selectedValue = bibleValues[position]
-                if (selectedValue != prefs.getString(KEY_BIBLE_VERSION, "")) {
+                if (selectedValue != prefs.getString(KEY_BIBLE_VERSION, "Schlachter51.xml")) {
                     prefs.edit { putString(KEY_BIBLE_VERSION, selectedValue) }
                     BibelVersRepository.invalidateCache()
                     bibleVersionChanged = true
