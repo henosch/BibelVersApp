@@ -34,17 +34,20 @@ PERFEKT FÜR DICH WENN:
 • Du eine schnelle, zuverlässige Offline-App willst.
 
 Technische Highlights:
-• Unterstützt Android 6.0 bis Android 16+
+• Unterstützt Android 6.0 bis Android 17
 • Modernes Design für Smartphones & Tablets
 • HTTPS-Verschlüsselung für Streams und Links
 • Extrem batterieschonend und speichereffizient
 
 Lade dir jetzt deinen täglichen Begleiter herunter!
 
+Changelog (Version 2.3.6):
+• 40 neue Verspaare, unter anderem aus Rut, Jeremia, Ester und Zefanja.
+• Doppelte Verse entfernt.
+• Bibelstellen korrigiert: Ein Tippen öffnet jetzt den richtigen Vers.
+
 Changelog (Version 2.3.3):
-• Tägliche Erinnerung wieder zuverlässig: Nach Geräte-Neustart oder App-Update wird die Push-Benachrichtigung automatisch wieder eingeplant (BootReceiver).
-• Robustere Planung: Erinnerung wird zusätzlich beim App-Start defensiv neu gesetzt.
-• Aktualisierte Bibliotheken (Gradle 8.14.4, androidx.core-ktx 1.18.0); Lint sauber ohne Warnungen.
+• Tägliche Erinnerung funktioniert auch nach Geräte-Neustart oder App-Update zuverlässig.
 
 Changelog (Version 2.3):
 • Drei Bibelübersetzungen zur Auswahl (Schlachter 1951, Luther 1912, Elberfelder 1871); Umschalten funktioniert ohne App-Neustart.
